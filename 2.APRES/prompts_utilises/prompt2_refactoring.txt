@@ -1,0 +1,12 @@
+Refactorise cette carte de tarification en une structure de composant réutilisable.
+
+Crée une structure HTML réutilisable ainsi que des classes CSS réutilisables.
+
+La carte doit prendre en charge :
+
+le titre
+le prix
+la liste des fonctionnalités
+le texte du bouton
+
+Utilise un HTML sémantique propre et du CSS moderne.

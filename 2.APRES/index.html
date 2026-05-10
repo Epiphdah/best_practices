@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing Cards</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="layout">
+    <section class="pricing-grid" aria-label="Offres tarifaires">
+      <!-- Card component -->
+      <article class="pricing-card" aria-labelledby="plan-basic-title">
+        <header class="pricing-card__header">
+          <h2 class="pricing-card__title" id="plan-basic-title">Basic Plan</h2>
+          <p class="pricing-card__price">
+            <span class="pricing-card__amount">$9.99</span>
+            <span class="pricing-card__period">/mois</span>
+          </p>
+        </header>
+
+        <ul class="pricing-card__features" aria-label="Fonctionnalités incluses">
+          <li class="pricing-card__feature">1 GB Storage</li>
+          <li class="pricing-card__feature">Support basique</li>
+          <li class="pricing-card__feature">Fonctionnalités essentielles</li>
+        </ul>
+
+        <footer class="pricing-card__footer">
+          <button class="btn btn--primary pricing-card__button" type="button">
+            Démarrer l'essai
+          </button>
+        </footer>
+      </article>
+
+      <!-- Example second reusable instance -->
+      <article class="pricing-card" aria-labelledby="plan-pro-title">
+        <header class="pricing-card__header">
+          <h2 class="pricing-card__title" id="plan-pro-title">Pro Plan</h2>
+          <p class="pricing-card__price">
+            <span class="pricing-card__amount">$19.99</span>
+            <span class="pricing-card__period">/mois</span>
+          </p>
+        </header>
+
+        <ul class="pricing-card__features" aria-label="Fonctionnalités incluses">
+          <li class="pricing-card__feature">50 GB Storage</li>
+          <li class="pricing-card__feature">Support prioritaire</li>
+          <li class="pricing-card__feature">Rapports avancés</li>
+        </ul>
+
+        <footer class="pricing-card__footer">
+          <button class="btn btn--primary pricing-card__button" type="button">
+            Choisir Pro
+          </button>
+        </footer>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

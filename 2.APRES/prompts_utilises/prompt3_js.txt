@@ -1,0 +1,85 @@
+Améliore les cartes de produits / tarification existantes en utilisant JavaScript afin d’augmenter l’interactivité et les effets visuels.
+
+Objectifs :
+
+* Rendre les cartes plus modernes et visuellement attrayantes
+* Ajouter des interactions fluides au survol en JavaScript (pas uniquement en CSS)
+* Appliquer des effets de dégradés dynamiques sur les boutons
+* Améliorer l’expérience utilisateur avec des micro-interactions
+
+---
+
+## Exigences :
+
+### 1. Style des boutons (dégradés)
+
+* Ajouter des arrière-plans en dégradé dynamiques à tous les boutons des cartes
+* Utiliser l’un des thèmes suivants :
+
+**OPTION A (thème complémentaire) :**
+
+* Dégradé orange → bleu foncé
+  Exemple : #ff7a18 → #1e3a8a
+
+**OPTION B (thème nature) :**
+
+* Dégradé basé uniquement sur le vert
+  Exemple : #22c55e → #14532d → #86efac
+
+* S’assurer que les dégradés soient fluides et modernes
+
+* Ajouter un léger effet de glow (lueur) au survol
+
+---
+
+### 2. Effets de survol des cartes (via JavaScript)
+
+* Au passage de la souris :
+
+  * légère mise à l’échelle (1.03)
+  * augmentation de l’ombre (effet d’élévation)
+  * léger effet d’inclinaison (rotateX / rotateY max 5°)
+
+* Au retrait de la souris :
+
+  * retour fluide à l’état initial
+
+---
+
+### 3. Amélioration des animations
+
+* Ajouter une animation d’apparition au chargement de la page (fade-in)
+* Décaler l’apparition des cartes (stagger delay)
+* Utiliser des transitions fluides (ease-out / cubic-bezier)
+
+---
+
+### 4. Micro-interactions
+
+* Les boutons doivent réagir au clic avec une animation de type ripple ou scale
+* Les cartes doivent sembler interactives et “vivantes”
+* Ajouter des transitions fluides (0.3s à 0.5s)
+
+---
+
+### 5. Améliorations optionnelles
+
+* Détecter le mode sombre (prefers-color-scheme)
+* Ajuster légèrement les dégradés en mode sombre
+* Améliorer l’accessibilité (états focus sur les boutons)
+* Assurer la responsivité sur mobile (désactiver l’effet tilt sur petits écrans)
+
+---
+
+### 6. Contraintes de code
+
+* Utiliser uniquement JavaScript vanilla
+* Ne pas utiliser de frameworks (React, Vue, etc.)
+* Garder un code propre, réutilisable et modulaire
+* Séparer la logique en fonctions :
+
+  * initCardEffects()
+  * applyHoverEffect()
+  * applyButtonAnimations()
+
+---
